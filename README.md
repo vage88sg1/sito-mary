@@ -1,6 +1,6 @@
 # Sito Dott.ssa Maria Grazia Grosso
 
-Sito vetrina (one-page) per la **Dott.ssa Maria Grazia Grosso** — Psichiatra e Psicoterapeuta a Belvedere Marittimo (CS).
+Sito vetrina (one-page) per la **Dott.ssa Maria Grazia Grosso** — Psichiatra e Psicoterapeuta a Belvedere Marittimo e Scalea (CS).
 
 Sito statico: un singolo file [`index.html`](index.html) con CSS inline e i loghi in [`assets/logo/`](assets/logo). Nessuna build, nessuna dipendenza.
 
@@ -36,13 +36,13 @@ Restano da confermare:
 
 La pagina **Privacy** riguarda esclusivamente navigazione e funzionamento del sito (hosting, tema, mappa e apertura dei servizi esterni). Prenotazioni, comunicazioni con lo studio e attività clinica saranno disciplinate da un'informativa separata, come indicato dall'utente. Appuntoo è considerato già verificato.
 
-La sezione "Chi sono" presenta biografia e formazione affiancate su desktop e in sequenza su mobile, senza riquadro fotografico. La mappa OpenStreetMap è un'immagine locale (`assets/mappe/studio-belvedere-osm.jpg`) con attribuzione e link a Google Maps: non carica iframe, cookie o risorse da servizi di mappe esterni. Google Maps, OpenStreetMap e WhatsApp si aprono soltanto su richiesta tramite link esterni.
+La sezione "Chi sono" presenta biografia e formazione affiancate su desktop e in sequenza su mobile, senza riquadro fotografico. Le due mappe OpenStreetMap in `assets/mappe/` sono immagini locali con attribuzione e link a Google Maps. La visualizzazione delle mappe non carica iframe, cookie o risorse da servizi esterni. Google Maps, OpenStreetMap e WhatsApp si aprono soltanto su richiesta tramite link esterni.
 
 Lo sfondo iniziale usa l’illustrazione approvata dei neuroni stilizzati (`assets/sfondi/neuroni-organici.webp`), ospitata localmente e ottimizzata in WebP. Intensità, tonalità e posizione si adattano al tema e allo schermo; l’immagine è decorativa e non contiene testi o loghi.
 
 La revisione responsive protegge le unità numeriche (durate, anni, telefono e dati professionali) e mantiene il menu entro l’altezza disponibile. Il simbolo WhatsApp è l’asset ufficiale Meta, ospitato localmente; provenienza e condizioni d’uso in `assets/icons/WHATSAPP-SOURCE.md`.
 
-Immagine della mappa e coordinate (`39.617406, 15.858948`) provengono dalla sede di Belvedere Marittimo nel repository [sito-gaetano-grosso](https://github.com/vage88sg1/sito-gaetano-grosso/blob/76457b95decc8ac6760966be8329c297144dbf8b/index.html). Dati cartografici © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+Immagine della mappa e coordinate (`39.617406, 15.858948`) provengono dalla sede di Belvedere Marittimo nel repository [sito-gaetano-grosso](https://github.com/vage88sg1/sito-gaetano-grosso/blob/76457b95decc8ac6760966be8329c297144dbf8b/index.html). La mappa di Scalea (`assets/mappe/studio-scalea-osm.jpg`) è stata composta da un singolo riquadro OpenStreetMap al livello di zoom 17, centrato sulle coordinate fornite (`39.807674, 15.799690`). Dati cartografici © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 > I materiali di riferimento e le bozze del sito sono conservati nella cartella di lavoro principale Studio Mary, in `../_sources/sito-mary/`. Gli altri materiali, le esportazioni e i file temporanei si trovano nelle cartelle `../assets/`, `../output/`, `../_sources/` e `../tmp/`. Il repository contiene solo il sito e le sue risorse.
 
